@@ -20,7 +20,7 @@
     "@tailwindcss/typography": "^0.5.20",
     "nuxt": "^4.6.4",
     "nuxt-og-image": "^7.0.7",
-    "nuxt-schema-org": "^7.0.1",
+    "nuxt-schema-org": "^7.1.2",
     "prettier": "^3.9.10",
     "satori": "^0.47.1",
     "serve": "^14.2.8",
