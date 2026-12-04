@@ -18,7 +18,7 @@
     "@nuxtjs/sitemap": "^9.1.0",
     "@resvg/resvg-js": "^2.6.2",
     "@tailwindcss/typography": "^0.5.20",
-    "nuxt": "^4.6.4",
+    "nuxt": "^4.7.0",
     "nuxt-og-image": "^7.0.7",
     "nuxt-schema-org": "^7.0.1",
     "prettier": "^3.9.10",
