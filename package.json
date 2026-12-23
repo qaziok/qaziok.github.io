@@ -22,7 +22,7 @@
     "nuxt-og-image": "^7.4.1",
     "nuxt-schema-org": "^7.2.0",
     "prettier": "^3.9.10",
-    "satori": "^0.63.2",
+    "satori": "^0.67.1",
     "serve": "^14.2.8",
     "sharp": "^0.35.5",
     "tailwindcss": "^4.3.4"
